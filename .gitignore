@@ -1,0 +1,8 @@
+*.backup
+*.before-*
+*.tar.gz
+earch*
+android-test/earch*
+.DS_Store
+.vercel/
+android-test/

@@ -1,0 +1,244 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1929;
+  color: #fff;
+}
+
+header {
+  text-align: center;
+  padding: 35px 15px 25px;
+  background: linear-gradient(145deg,#10243b,#193c58);
+  border-bottom: 1px solid #b99a57;
+}
+
+.logo {
+  font-size: 42px;
+  color: #dfc27c;
+}
+
+h1 {
+  color: #e5ca88;
+  margin: 10px;
+}
+
+header p {
+  color: #c5d0da;
+}
+
+main {
+  width: min(92%, 520px);
+  margin: 25px auto;
+}
+
+.next-prayer {
+  text-align: center;
+  padding: 28px 15px;
+  border: 1px solid #b99a57;
+  border-radius: 20px;
+  background: linear-gradient(145deg,#19344f,#10243b);
+  box-shadow: 0 8px 30px #0005;
+}
+
+.next-prayer span {
+  color: #d9bd78;
+}
+
+.next-prayer h2 {
+  margin-bottom: 8px;
+}
+
+#nextTime {
+  font-size: 38px;
+  font-weight: bold;
+  color: #e5ca88;
+  direction: ltr;
+}
+
+#countdown {
+  color: #c5d0da;
+}
+
+.prayers, .settings {
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #29445d;
+  border-radius: 18px;
+  background: #12263b;
+}
+
+.prayers h2, .settings h2 {
+  color: #e5ca88;
+  text-align: center;
+}
+
+.prayer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 5px;
+  border-bottom: 1px solid #29445d;
+  gap: 8px;
+}
+
+.prayer:last-child {
+  border: 0;
+}
+
+.prayer-time {
+  color: #e5ca88;
+  direction: ltr;
+}
+
+.prayer label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #e5ca88;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  border: 0;
+  border-radius: 12px;
+  background: #d5b76c;
+  color: #10243b;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#notificationStatus {
+  text-align: center;
+  color: #c5d0da;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #d9bd78;
+}
+
+.settings button {
+  margin-bottom: 10px;
+}
+
+/* New official logo */
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 12px;
+}
+.logo img {
+  display: block;
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+  border-radius: 22px;
+  filter: drop-shadow(0 5px 12px #0008);
+}
+header h1 {
+  margin: 8px 0;
+  color: #e5ca88;
+  font-size: 27px;
+}
+
+.creator-credit {
+  color: #d9bd78;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  margin: 5px 0 12px;
+  letter-spacing: .2px;
+}
+
+/* Prominent creator credit */
+header .creator-credit {
+  display: block;
+  width: fit-content;
+  max-width: 94%;
+  margin: 12px auto 18px !important;
+  padding: 12px 18px;
+  color: #ffe5a3 !important;
+  background: linear-gradient(135deg, #123d2b, #0b1929);
+  border: 2px solid #d9bd78;
+  border-radius: 14px;
+  font-size: 17px !important;
+  font-weight: 900 !important;
+  line-height: 1.8;
+  text-align: center;
+  text-shadow: 0 1px 8px #d9bd7866;
+  box-shadow: 0 4px 18px #0005, 0 0 12px #d9bd7833;
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 480px) {
+  header .creator-credit {
+    font-size: 15px !important;
+    padding: 10px 12px;
+  }
+}
+
+/* EXTRA LARGE CREATOR NAME */
+header .creator-credit {
+  display: block !important;
+  width: 96% !important;
+  max-width: 600px !important;
+  box-sizing: border-box;
+  margin: 14px auto 22px !important;
+  padding: 18px 10px !important;
+  background: linear-gradient(120deg, #063c25, #12613c, #063c25) !important;
+  border: 3px solid #f4cf70 !important;
+  border-radius: 18px !important;
+  color: #ffe29a !important;
+  font-size: clamp(20px, 5.5vw, 30px) !important;
+  font-weight: 1000 !important;
+  line-height: 1.9 !important;
+  text-align: center !important;
+  text-shadow: 0 0 10px #ffdc83, 0 2px 4px #000 !important;
+  box-shadow: 0 0 22px #d9bd7866, inset 0 0 15px #ffffff12 !important;
+  letter-spacing: .3px;
+  position: relative;
+  z-index: 10;
+}
+
+header .creator-credit {
+  font-size: clamp(18px, 4.8vw, 26px) !important;
+  padding: 15px 10px !important;
+  margin: 12px auto 18px !important;
+}
+
+.install-area {
+  width: 92%;
+  max-width: 550px;
+  margin: 15px auto;
+  text-align: center;
+}
+
+#installApp {
+  background: linear-gradient(120deg, #12613c, #0b432b);
+  color: #ffe29a;
+  border: 2px solid #d9b66f;
+  border-radius: 14px;
+  padding: 13px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  width: 100%;
+}
+
+#installApp[hidden] {
+  display: none;
+}
+
+#installStatus {
+  color: #d9b66f;
+  font-size: 13px;
+}
